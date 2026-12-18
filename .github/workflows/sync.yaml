@@ -1,8 +1,9 @@
 name: Sync
 on:
   workflow_dispatch: {}
-  schedule:
-    - cron: "*/30 * * * *" # Runs every 30 minutes
+  # Scheduled sync disabled; run manually via workflow_dispatch if needed.
+  # schedule:
+  #   - cron: "*/30 * * * *" # Runs every 30 minutes
 
 jobs:
   sync:
